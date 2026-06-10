@@ -1,0 +1,7 @@
+{
+  "name": "Ozooba",
+  "description": "A warm, high-performance community home-cooked food sharing marketplace connecting local kitchens with nearby buyers in India.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
